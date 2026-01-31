@@ -1,4 +1,5 @@
 import { WalletButton } from '@/components/wallet-button';
+import { ERC20InteractionPanel } from '../components/ERC20InteractionPanel';
 
 export default function Home() {
   return (
@@ -13,6 +14,9 @@ export default function Home() {
         
         <div className="flex justify-center">
           <WalletButton />
+        </div>
+        <div className="flex justify-center">
+          <ERC20InteractionPanel />
         </div>
       </div>
     </main>
